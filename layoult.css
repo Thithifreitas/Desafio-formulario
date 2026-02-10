@@ -1,0 +1,83 @@
+.layout{
+    display: grid;
+    grid-template-columns: 33.75% 67.25%;
+    height: 100vh;
+    padding: 1.25rem;
+    overflow: hidden;
+    
+}
+
+.festivite{
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+max-width:21rem;
+padding: 2rem;
+
+}
+
+.festivite span{
+    margin-top: 1rem;
+    color: var(--Colors-Accent-pink, #FF598B);
+font-family: var(--Fonts-Family-Logo, "Leckerli One");
+font-size: var(--Fonts-Size-Logo, 2.5rem);
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: capitalize;
+}
+
+.festivite p{
+    color: var(--Colors-Text-text-heading, #F9F9F9);
+    font-family: var(--ff-body, "Open Sans");
+font-size: var(--text-body-sm);
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+
+main{
+overflow: auto;
+padding: 1.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: var(--shape-body);
+
+
+
+}
+
+aside{
+    padding: 0 1.25rem 0 0;
+
+}
+
+.aside-bg{
+    background-image: url(/img_background/Background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    width: 100%;
+    height: 100%;
+    border-radius: .5rem;
+
+}
+
+    .main-container{
+        margin: 5rem 0;
+        max-width: 51rem;
+         padding: 2rem;
+        /* cinza */
+        border-radius: .75rem;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: .75rem;
+
+        
+        
+
+        
+    }
+
+    
