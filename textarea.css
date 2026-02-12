@@ -1,0 +1,20 @@
+.textarea-wrapper{
+  height: 8.5rem;
+}
+
+.textarea-wrapper textarea{
+  width: 100%;
+  min-height: 8.5rem;
+  border-radius: 0.5rem;
+   border: 1px solid var(--Colors-Input-input-stroke, #363B40);
+    background: var(--Colors-Input-input-base, #1C1F21);
+    padding: 1rem;
+    font-family: var(--ff-body);
+    font-size: var(--text-body-md);
+    
+    color: rgb(206, 211, 211);
+}
+
+.textarea-wrapper textarea::placeholder{
+    color: var(--input-placeholder);
+}

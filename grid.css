@@ -1,0 +1,7 @@
+.grid-2, .coluns{
+    display: grid;
+    grid-template-columns:1fr 1fr;
+    gap: 1rem;
+    
+}
+

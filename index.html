@@ -36,8 +36,63 @@
                 <h1>Crie seu convite</h1>
                 <form>
                     <fieldset>
-                        
+                       <legend>
+                        <img src="/img_icones/calendar.svg" alt="">
+                        Sobre o evento
+                       </legend> 
+                    <div class="input-wrapper">
+                        <label for="Titulo">Titulo</label>
+                        <input type="text" name="event" id="Titulo" placeholder="Nome do evento">
+
+                    </div>
+
+                    <div class="grid-2">
+
                     
+
+                    <div class="input-wrapper">
+                        <label for="Inicio">Inicio</label>
+                        <input type="datetime-local" name="time" id="Inicio" placeholder="DD/MM/AAAA, --:--">
+
+                    </div>
+                <div class="input-wrapper">
+                        <label for="end">Fim</label>
+                        <input type="datetime-local" name="Tipo-evento" id="end">
+
+                    </div>
+                     
+                    </div>
+
+                    <div class="coluns">
+
+                    
+                    <div class="input-wrapper">
+
+                     
+                          <label for="Tipo">Tipo</label>
+                    <div class="input-wrapper-2">
+                            
+                        <input type="radio" name="Tipo" id="Presencial" value="Presencial">
+                        <label for="Presencial"><img src="/img_icones/predioazul.svg" alt="">Presencial</label>
+                        
+                       
+                        <input type="radio" name="Tipo" id="Online" value="Online">
+                        <label for="Online">
+                            <img src="/img_icones/video_homeoffice.svg" alt="">Online</label>
+                    </div> 
+                    </div>
+                    <div class="input-wrapper">
+                        <label for="Loc">Local</label>
+                        <input type="text" name="Tipo-evento" id="Loc" placeholder="Link ou endereço">
+
+                    </div>
+
+                </div>
+                <div class="textarea-wrapper">
+                    <label for="description">Descrição</label>
+                    <textarea name="description" id="description" placeholder="Escreva sobre os detalhes do evento"></textarea>
+                    
+                </div>
                     </fieldset>
                 </form>
             </div>
