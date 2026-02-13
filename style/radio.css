@@ -94,10 +94,15 @@ background: var(--shape-button);
   background: var(--shape-button);
 }
 
-
+.radio-tems input:checked + label{
+  box-shadow: 0 0 0 2px var(--brand-light);
+}
 .radio-tems input:checked + label,
 .radio-tems input:hover + label{
    box-shadow: 0 0 0 2px var(--brand-light);
 
 }
 
+.radio-tems input:hover + label{
+  transition: box-shadow 0.2s;
+}

@@ -22,6 +22,20 @@
     color: var(--input-placeholder);
 }
 
+.textarea-wrapper textarea:focus{
+  box-shadow: 0 0 0 2px var(--brand-light)
+}
+
+textarea:focus{
+  outline: none;
+}
+
+input:hover {
+  cursor: pointer;
+  box-shadow: 0 0 0 2px var(--brand-light);
+  transition: box-shadow .2s ;
+}
+
 .textarea-wrapper label{
 display: flex;
  gap: 1rem ;}

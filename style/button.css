@@ -1,0 +1,39 @@
+.button input {
+    display: none;
+
+}
+.button{
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.theme-toggle label {
+    display: flex;
+   align-items: center;
+   gap: 0.75rem;
+}
+
+.img-light {
+  display: none;
+}
+
+
+#dark:checked + label .img-light{
+    display: none;
+    
+}
+
+.img-light { display: none; }
+.img-dark { display: block; }
+
+#dark:checked + label .img-light { display: block; }
+#dark:checked + label .img-dark { display: none; }
+
+
+.Escuro {display: block;}
+.claro {display: none;}
+
+
+#dark:checked + label .Escuro {display: none;}
+#dark:checked + label .claro {display: block;}
