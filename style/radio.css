@@ -30,7 +30,7 @@ background: var(--shape-button);
 }
 
 .input-wrapper-2 input{
-    opacity: 0;
+    display: none;
     position: absolute;
     
 }
@@ -52,5 +52,52 @@ background: var(--shape-button);
     background: var(--input-hover);
 }
 
+.radio-tems{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  
+  gap: 0.5rem;
+}
 
+.radio-tems label{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0.25rem 0.5rem 0.25rem;
+  position: relative;
+  border-radius: 0.75rem;
+  cursor: pointer;
+   background: var(--shape-button);
+   min-width: 8.375rem;
+   width: 100%;
+   
+}
+
+.radio-tems span{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+
+
+}
+
+.radio-tems input + label::before{
+  content: "";
+  position: absolute;
+}
+
+.radio-tems input + label::before{
+  background: var(--shape-button);
+}
+
+
+.radio-tems input:checked + label,
+.radio-tems input:hover + label{
+   box-shadow: 0 0 0 2px var(--brand-light);
+
+}
 

@@ -1,0 +1,91 @@
+
+
+#orange + label::before {
+    background: var(--orange-color);
+}
+#cyan + label::before {
+    background: var(--cyan-color);
+}
+#pink + label::before {
+    background: var(--pink-color);
+}
+#green + label::before {
+    background: var(--green-color);
+}
+#yellow + label::before {
+    background: var(--yellow-color);
+}
+#danger + label::before {
+    background: var(--danger-color);
+}
+#fuschia + label::before {
+    background: var(--fuschia-color);
+}
+#lime + label::before {
+    background: var(--lime-color);
+}
+
+#blue + label::before {
+  background: var(--blue-color);
+}
+
+#navy + label::before {
+  background: var(--navy-color);
+}
+
+#purple + label::before {
+  background: var(--purple-color);
+}
+
+
+.colors label {
+ width: 2.5rem;
+height: 2.5rem;
+  border-radius: 62.4375rem;
+  background: var(--shape-button);
+    display: flex;                 /* MUITO IMPORTANTE */
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.colors label::before {
+  content: "";
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+   display: block;  
+   cursor: pointer;
+   
+}
+
+.colors input:checked + label::before{
+transform: scale(1.1);
+
+ 
+}
+
+.colors input:checked + label{
+  outline: 2px solid var(--brand-light);  
+}
+.colors input:hover + label::before{
+     transition: transform 0.2s ease;
+    
+}
+.colors input:hover + label{
+    outline: 2px solid var(--brand-light);
+}
+
+.colors{
+    display: flex; 
+    justify-content: space-between;
+    
+   
+}
+
+.colors input{
+  display: none;
+ 
+}
+
+

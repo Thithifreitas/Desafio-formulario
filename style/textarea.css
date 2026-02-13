@@ -1,10 +1,13 @@
 .textarea-wrapper{
   height: 8.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
 }
 
 .textarea-wrapper textarea{
   width: 100%;
-  min-height: 8.5rem;
+  height: 8.5rem;
   border-radius: 0.5rem;
    border: 1px solid var(--Colors-Input-input-stroke, #363B40);
     background: var(--Colors-Input-input-base, #1C1F21);
@@ -18,3 +21,7 @@
 .textarea-wrapper textarea::placeholder{
     color: var(--input-placeholder);
 }
+
+.textarea-wrapper label{
+display: flex;
+ gap: 1rem ;}
