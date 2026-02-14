@@ -102,4 +102,15 @@ font-weight: 400;
 line-height: normal;
 }
 
+/* DADOS PARA CONTATO */
+
+
+.email{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+
+}
+
+
 

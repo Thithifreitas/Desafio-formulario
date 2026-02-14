@@ -25,6 +25,9 @@
 .textarea-wrapper textarea:focus{
   box-shadow: 0 0 0 2px var(--brand-light)
 }
+.textarea-wrapper textarea:hover{
+  box-shadow: 0 0 0 2px var(--brand-light)
+}
 
 textarea:focus{
   outline: none;

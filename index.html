@@ -269,6 +269,56 @@
                  </div>
               </div>
             </fieldset>
+
+            <fieldset>
+              <legend> <img src="/img_icones/contact.svg" alt="icone de contato">Dados para contato</legend>
+
+              <div class="input-wrapper">
+                <label for="name">Nome</label>
+                <input type="text" name="contacto" id="name" placeholder="Nome completo" required>
+                <span> <img src="/img_icones/circle-alert.svg" alt="">Campo obrigatório</span>
+              </div>
+              <div class="email">
+                <div class="input-wrapper">
+              <label for="email">Email</label>
+              <input type="email" name="contecto" id="email" required placeholder="exemplo@email.com">
+
+                </div>
+
+
+                <div class="input-wrapper">
+
+            <label for="phone">Telefone</label>
+              <input type="tel" name="phone" id="phone" placeholder="(99) 99999-9999 " required pattern="\(\d{2}\)\s\d{4,5}-\d{4}">
+                </div>
+
+              </div>
+
+            </fieldset>
+
+            <fieldset>
+
+          <div class="terms">
+
+         
+              <div class="input-wrapper">
+
+                <input type="checkbox" name="Term" id="concordo">
+                <label for="concordo"><img class="close"src="/img_icones/quadradovazio.png" alt="Seletor Vazio"> <img class="open" src="/img_icones/seletor.png" alt=""><span>Li e concordo com os <strong>Termos e Condições </strong>e com a <strong>Política de Privacidade</strong></span> </label>
+                 </div>
+
+              <div class="input-wrapper">
+                <input type="checkbox" name="Term" id="term-email">
+                <label for="term-email"><img class="close" src="/img_icones/quadradovazio.png" alt="Seletor Vazio"> <img class="open" src="/img_icones/seletor.png" alt=""><span> Aceito receber atualizações e promoções por  </label>
+                </div>
+
+              <div class="input-wrapper">
+                <input type="checkbox" name="Term" id="sms">
+                <label for="sms"><img class="close" src="/img_icones/quadradovazio.png" alt="Seletor Vazio"> <img class="open"src="/img_icones/seletor.png" alt=""><span> Aceito receber atualizações e promoções por SMS</span> </label>
+               </div> 
+
+              </div>
+            </fieldset>
           </form>
         </div>
       </main>
