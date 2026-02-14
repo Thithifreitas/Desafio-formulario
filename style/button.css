@@ -5,6 +5,7 @@
 .button{
     display: flex;
     flex-direction: column;
+  
     gap: 0.75rem;
 }
 
@@ -37,3 +38,68 @@
 
 #dark:checked + label .Escuro {display: none;}
 #dark:checked + label .claro {display: block;}
+
+
+.geral{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+  align-items: start;
+  padding: .75rem 0 0 0 ;
+  width: 100%;
+}
+
+/* PARTE DO BOTÃO DE ARQUIVO */
+
+.arquivo input{
+    display: none;
+
+    
+   
+}
+.arquivo span {
+    flex: 1;
+}
+
+.arquivo label:hover{
+    box-shadow: 0 0 0 2px var(--brand-light);
+}
+.arquivo label{
+ display: flex;
+height: 2.5rem;
+padding: 0.25rem 0.75rem;
+justify-content: center;
+align-items: center;
+gap: 0.5rem;
+background: var(--shape-hover);
+border-radius: 0.5rem;
+flex: 1;
+}
+.arquivo{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+     width: 100%;
+}
+
+.button, .input-wrapper-3{
+      display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.input-wrapper-3{
+    width: 100%;
+}
+.arquivo .span-2 {
+    min-width: max-content;
+
+    color: var(--Colors-Input-input-placeholder, #869198);
+    font-family: var(--Fonts-Family-Body, "Open Sans");
+    font-size: var(--Fonts-Size-Body-Md, 1rem);
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+
