@@ -1,0 +1,43 @@
+.error{
+    display: none;
+    color: var(--Colors-Feedback-danger, #FF5959);
+font-family: var(--Fonts-Family-Body, "Open Sans");
+font-size: var(--Fonts-Size-Body-Xs, 0.75rem);
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+gap: 0.5rem;
+
+}
+textarea, input:invalid:focus {
+    box-shadow: none;
+    border: 2px solid var(--Colors-Feedback-danger);
+}
+
+textarea, input:invalid {
+   box-shadow: 0 0 0 0.125rem var(--Colors-Feedback-danger);
+}
+
+input[type="text"]:invalid,
+input[type="email"]:invalid,
+input[type="tel"]:invalid,
+input[type="textarea"]:invalid  {
+  border: 2px solid var(--danger-color);
+  
+}
+input:invalid + .error,
+textarea:invalid + .error{
+  display: flex;
+  color: var(--danger-color);
+font-family: var(--Fonts-Family-Body, "Open Sans");
+font-size: var(--Fonts-Size-Body-Xs, 0.75rem);
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+
+}
+
+
+
+
+

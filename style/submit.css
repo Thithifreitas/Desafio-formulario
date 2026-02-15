@@ -1,0 +1,32 @@
+.footer-1 input{
+    display: none;
+}
+
+.footer-1 label {
+    background: var(--brand-dark);
+    display: flex;
+    gap: 0.75rem;
+    color: var(--Colors-Text-text-heading, #F9F9F9);
+font-family: var(--Fonts-Family-Body, "Open Sans");
+font-size: var(--Fonts-Size-Body-Md, 1rem);
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+padding: 0.25rem 1.25rem;
+justify-content: center;
+align-items: center;
+height: 3rem;
+border-radius: 0.5rem;
+
+}
+
+.footer-1 label:hover{
+    background: var(--brand-mid);
+    transition: background 0.2s;
+}
+
+.footer-1{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
